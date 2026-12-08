@@ -1,0 +1,10 @@
+# Ignore OS/editor temporary files — never publish anything outside the static site
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.docx
+*.pdf
+*.zip

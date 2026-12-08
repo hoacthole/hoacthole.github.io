@@ -1,0 +1,17 @@
+User-agent: LinkedInBot
+Allow: /index.html
+Allow: /images/og-cover.jpg
+Disallow: /
+
+User-agent: facebookexternalhit
+Allow: /index.html
+Allow: /images/og-cover.jpg
+Disallow: /
+
+User-agent: Twitterbot
+Allow: /index.html
+Allow: /images/og-cover.jpg
+Disallow: /
+
+User-agent: *
+Disallow: /

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 76" fill="none">
+  <rect width="120" height="76" rx="10" fill="#E6F4F1"/>
+  <rect x="0.75" y="0.75" width="118.5" height="74.5" rx="9.25" stroke="#CFE6E1" stroke-width="1.5"/>
+  <!-- Secondary warm amber conversation bubble (back right) -->
+  <path d="M72 22h28a8 8 0 0 1 8 8v15a8 8 0 0 1-8 8h-5l4 8-12-8H72a8 8 0 0 1-8-8V30a8 8 0 0 1 8-8Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="80" cy="37.5" r="2.3" fill="#B45309"/>
+  <circle cx="88" cy="37.5" r="2.3" fill="#B45309"/>
+  <circle cx="96" cy="37.5" r="2.3" fill="#B45309"/>
+  <!-- Primary deep teal conversation bubble (front left) -->
+  <path d="M22 14h42a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H36l-13 9 3.5-9H22a10 10 0 0 1-10-10V24a10 10 0 0 1 10-10Z" fill="#134E4A"/>
+  <text x="43" y="42" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-weight="700" font-size="25" fill="#FAF8F5">粵</text>
+</svg>
